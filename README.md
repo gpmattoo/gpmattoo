@@ -1,10 +1,15 @@
-Hi, I'm Piyush Mattoo. I work with enterprises at Amazon Web Services, shaping architecture and AI strategy for Fortune 500 customers in regulated industries. I have more than a decade of experience building enterprise-scale distributed systems, and I specialize in modern software architecture, containers, generative AI and security.
+Hi, this is Piyush Mattoo. Piyush works with enterprises at Amazon Web Services, where he shapes architecture and AI strategy for Fortune 500 customers in regulated industries. He has more than a decade of experience building enterprise-scale distributed systems. He specializes in modern software architecture, containers, generative AI and security.
 
-![AWS](...) ![Kubernetes](...) ![Docker](...) ![Python](...) ![Terraform](...)
+![AWS](https://img.shields.io/badge/Code-AWS-informational?style=flat&logo=Amazon%20AWS&logoColor=white&color=2bbc8a)
+![Kubernetes](https://img.shields.io/badge/Containerization-Kubernetes-informational?style=flat&logo=Kubernetes&logoColor=white&color=2bbc8a)
+![Docker](https://img.shields.io/badge/Containerization-Docker-informational?style=flat&logo=Docker&logoColor=white&color=2bbc8a)
+![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=Python&logoColor=white&color=2bbc8a)
+![Terraform](https://img.shields.io/badge/IaC-Terraform-informational?style=flat&logo=Terraform&logoColor=white&color=2bbc8a)
 
-### 🔭 Open-source contributions
 
-- **Amazon EKS:** [Karpenter Blueprints](https://github.com/aws-samples/karpenter-blueprints), [EKS Best Practices Guide](https://github.com/aws/aws-eks-best-practices), [EKS Nitro sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox), [EKS PCI DSS compliance review](https://github.com/aws-samples/sample-eks-pci-compliance-review)
-- **Amazon ECS:** [GPU inference pipeline and GPU auto-repair sample](https://github.com/aws-samples/sample-ecs-inference-pipeline)
-- **AI-driven development:** [AI-DLC workflows](https://github.com/awslabs/aidlc-workflows), [Collaborative AI-DLC](https://github.com/aws-samples/sample-collaborative-ai-dlc)
-- **Observability:** [CDK AWS Observability Accelerator](https://github.com/aws-observability/cdk-aws-observability-accelerator)
+- 🔭 Contributor to [AI-DLC workflows](https://github.com/awslabs/aidlc-workflows) and [Collaborative AI-DLC](https://github.com/aws-samples/sample-collaborative-ai-dlc)
+- 🔭 Contributor to [ECS GPU inference pipeline and GPU auto-repair sample](https://github.com/aws-samples/sample-ecs-inference-pipeline)
+- 🔭 Contributor to [EKS Nitro sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox) and [EKS PCI DSS compliance review](https://github.com/aws-samples/sample-eks-pci-compliance-review)
+- 🔭 Contributor to [AWS EKS Best Practices Guide](https://github.com/aws/aws-eks-best-practices) and [CDK AWS Observability Accelerator](https://github.com/aws-observability/cdk-aws-observability-accelerator)
+- 🔭 Contributor to [Karpenter Blueprints for Amazon EKS](https://github.com/aws-samples/karpenter-blueprints)
+
