@@ -10,5 +10,5 @@ Hi, this is Piyush Mattoo. Piyush works with enterprises at Amazon Web Services,
 - 🔭 Contributor to [ECS GPU inference pipeline and GPU auto-repair sample](https://github.com/aws-samples/sample-ecs-inference-pipeline)
 - 🔭 Contributor to [EKS Nitro sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox) and [EKS PCI DSS compliance review](https://github.com/aws-samples/sample-eks-pci-compliance-review)
 - 🔭 Contributor to [AWS EKS Best Practices Guide](https://github.com/aws/aws-eks-best-practices) and [CDK AWS Observability Accelerator](https://github.com/aws-observability/cdk-aws-observability-accelerator)
-- - 🔭 Contributor to [Karpenter Blueprints for Amazon EKS](https://github.com/aws-samples/karpenter-blueprints)
+- 🔭 Contributor to [Karpenter Blueprints for Amazon EKS](https://github.com/aws-samples/karpenter-blueprints)
 
